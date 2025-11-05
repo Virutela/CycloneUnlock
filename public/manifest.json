@@ -1,0 +1,43 @@
+{
+  "name": "CycloneUnlock - Servicios de Desbloqueo",
+  "short_name": "CycloneUnlock",
+  "description": "Servicios profesionales de desbloqueo de dispositivos. Bypass iCloud, quitar cuenta Google y remover MDM de manera segura y eficiente.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1a73e8",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "es",
+  "categories": ["business", "utilities"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Contactar WhatsApp",
+      "short_name": "WhatsApp",
+      "description": "Contactar por WhatsApp",
+      "url": "/?action=whatsapp",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Modelos iPhone",
+      "short_name": "iPhone",
+      "description": "Ver modelos iPhone compatibles",
+      "url": "/iphone-models.html",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
